@@ -25,6 +25,12 @@
 3. **Integración**: Incluye las URLs proporcionadas por el paquete en tu archivo `urls.py`.
 4. **Migraciones**: Ejecuta las migraciones para crear los modelos necesarios en la base de datos.
 
-## Contribuciones
 
-¡Las contribuciones son bienvenidas! Si deseas mejorar la documentación, corregir errores o agregar nuevas funcionalidades, por favor revisa las [Directrices de Contribución](https://github.com/felileivas/django-clave-unica/blob/master/CONTRIBUTING.md) antes de enviar un pull request.
+## 🤝 Contribuir
+
+¡Las contribuciones son bienvenidas! Sigue estos pasos para colaborar:
+
+1. Haz un fork del repositorio.
+2. Crea una nueva rama para tu funcionalidad o corrección de errores (`git checkout -b mi-nueva-funcionalidad`).
+3. Realiza tus cambios y escribe pruebas para los mismos.
+4. Envía un pull request explicando tu contribución.
